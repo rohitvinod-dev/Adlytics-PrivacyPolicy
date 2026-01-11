@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Your Data - Adlytics</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.7;
+            color: #333;
+            background: #fafafa;
+        }
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+        }
+        h1 { color: #d93025; margin-bottom: 8px; }
+        h2 { color: #202124; margin-top: 32px; }
+        .step {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 16px 0;
+            border-left: 4px solid #1a73e8;
+        }
+        .step-number {
+            background: #1a73e8;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 12px;
+        }
+        a { color: #1a73e8; }
+        .highlight {
+            background: #e8f0fe;
+            padding: 16px;
+            border-radius: 8px;
+            margin: 16px 0;
+        }
+        .warning {
+            background: #fce8e6;
+            padding: 16px;
+            border-radius: 8px;
+            margin: 16px 0;
+            border-left: 4px solid #d93025;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Delete Your Data</h1>
+        <p>This page explains how to delete your data from <strong>Adlytics</strong>.</p>
+
+        <div class="highlight">
+            <strong>Important:</strong> Adlytics does NOT create a separate user account. We use Google Sign-In for authentication, and all your AdMob analytics data is stored <strong>locally on your device only</strong>.
+        </div>
+
+        <h2>What Data Does Adlytics Store?</h2>
+        <ul>
+            <li><strong>On your device:</strong> Cached AdMob analytics data, app preferences, daily goals</li>
+            <li><strong>On our servers:</strong> Nothing - we do not store any of your data on external servers</li>
+        </ul>
+
+        <h2>How to Delete Your Data</h2>
+
+        <div class="step">
+            <span class="step-number">1</span>
+            <strong>Sign Out from Adlytics</strong>
+            <p>Open Adlytics → Go to Profile/Settings → Tap "Sign Out"</p>
+            <p>This immediately revokes the app's access to your AdMob data.</p>
+        </div>
+
+        <div class="step">
+            <span class="step-number">2</span>
+            <strong>Clear App Data (Android)</strong>
+            <p>Go to Settings → Apps → Adlytics → Storage → Clear Data</p>
+            <p>This deletes all locally cached data, preferences, and goals.</p>
+        </div>
+
+        <div class="step">
+            <span class="step-number">3</span>
+            <strong>Revoke Google Access (Optional)</strong>
+            <p>Visit <a href="https://myaccount.google.com/permissions" target="_blank">myaccount.google.com/permissions</a></p>
+            <p>Find "Adlytics" and click "Remove Access" to fully revoke permissions.</p>
+        </div>
+
+        <h2>What Gets Deleted?</h2>
+        <table style="width:100%; border-collapse: collapse; margin: 16px 0;">
+            <tr style="background: #f8f9fa;">
+                <th style="padding: 12px; text-align: left; border-bottom: 2px solid #e8eaed;">Data Type</th>
+                <th style="padding: 12px; text-align: left; border-bottom: 2px solid #e8eaed;">Deleted When</th>
+            </tr>
+            <tr>
+                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Cached AdMob analytics</td>
+                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Clear App Data (Step 2)</td>
+            </tr>
+            <tr>
+                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Daily goals & preferences</td>
+                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Clear App Data (Step 2)</td>
+            </tr>
+            <tr>
+                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Google Sign-In session</td>
+                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Sign Out (Step 1)</td>
+            </tr>
+            <tr>
+                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Google permissions</td>
+                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Revoke Access (Step 3)</td>
+            </tr>
+        </table>
+
+        <div class="warning">
+            <strong>Note:</strong> Uninstalling the app will also delete all locally stored data.
+        </div>
+
+        <h2>Contact Us</h2>
+        <p>If you have questions about data deletion, contact us at: <a href="mailto:rohitvinod.dev@gmail.com">rohitvinod.dev@gmail.com</a></p>
+
+        <p style="margin-top: 32px; color: #666; font-size: 14px;">
+            <a href="index.html">← Back to Privacy Policy</a>
+        </p>
+    </div>
+</body>
+</html>
