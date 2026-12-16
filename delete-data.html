@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Delete Your Data - Adlytics</title>
+    <title>Delete your Adlytics account and data | Adlytics</title>
     <style>
         * { box-sizing: border-box; }
         body {
@@ -59,77 +59,27 @@
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Delete Your Data</h1>
-        <p>This page explains how to delete your data from <strong>Adlytics</strong>.</p>
-
-        <div class="highlight">
-            <strong>Important:</strong> Adlytics does NOT create a separate user account. We use Google Sign-In for authentication, and all your AdMob analytics data is stored <strong>locally on your device only</strong>.
-        </div>
-
-        <h2>What Data Does Adlytics Store?</h2>
-        <ul>
-            <li><strong>On your device:</strong> Cached AdMob analytics data, app preferences, daily goals</li>
-            <li><strong>On our servers:</strong> Nothing - we do not store any of your data on external servers</li>
-        </ul>
-
-        <h2>How to Delete Your Data</h2>
-
-        <div class="step">
-            <span class="step-number">1</span>
-            <strong>Sign Out from Adlytics</strong>
-            <p>Open Adlytics → Go to Profile/Settings → Tap "Sign Out"</p>
-            <p>This immediately revokes the app's access to your AdMob data.</p>
-        </div>
-
-        <div class="step">
-            <span class="step-number">2</span>
-            <strong>Clear App Data (Android)</strong>
-            <p>Go to Settings → Apps → Adlytics → Storage → Clear Data</p>
-            <p>This deletes all locally cached data, preferences, and goals.</p>
-        </div>
-
-        <div class="step">
-            <span class="step-number">3</span>
-            <strong>Revoke Google Access (Optional)</strong>
-            <p>Visit <a href="https://myaccount.google.com/permissions" target="_blank">myaccount.google.com/permissions</a></p>
-            <p>Find "Adlytics" and click "Remove Access" to fully revoke permissions.</p>
-        </div>
-
-        <h2>What Gets Deleted?</h2>
-        <table style="width:100%; border-collapse: collapse; margin: 16px 0;">
-            <tr style="background: #f8f9fa;">
-                <th style="padding: 12px; text-align: left; border-bottom: 2px solid #e8eaed;">Data Type</th>
-                <th style="padding: 12px; text-align: left; border-bottom: 2px solid #e8eaed;">Deleted When</th>
-            </tr>
-            <tr>
-                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Cached AdMob analytics</td>
-                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Clear App Data (Step 2)</td>
-            </tr>
-            <tr>
-                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Daily goals & preferences</td>
-                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Clear App Data (Step 2)</td>
-            </tr>
-            <tr>
-                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Google Sign-In session</td>
-                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Sign Out (Step 1)</td>
-            </tr>
-            <tr>
-                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Google permissions</td>
-                <td style="padding: 12px; border-bottom: 1px solid #e8eaed;">Revoke Access (Step 3)</td>
-            </tr>
-        </table>
-
-        <div class="warning">
-            <strong>Note:</strong> Uninstalling the app will also delete all locally stored data.
-        </div>
-
-        <h2>Contact Us</h2>
-        <p>If you have questions about data deletion, contact us at: <a href="mailto:rohitvinod.dev@gmail.com">rohitvinod.dev@gmail.com</a></p>
-
-        <p style="margin-top: 32px; color: #666; font-size: 14px;">
-            <a href="index.html">← Back to Privacy Policy</a>
-        </p>
-    </div>
+<main class="container">
+<h1>Delete your Adlytics account and data</h1>
+<p>Use the Google account you linked to Adlytics: AdMob Analytics. Deletion is permanent. Export any reports you want to keep first.</p>
+<h2>Delete without installing the app</h2>
+<p><a href="https://adlytics-prod.firebaseapp.com/">Open secure account deletion</a></p>
+<p>Sign in with Google to find your existing Adlytics account. Check the account shown, tick the confirmation box and select <strong>Delete account</strong>. Choose the same Google account again to authorize deletion. You can cancel before completing this check. Email cannot authorize deletion.</p>
+<h2>Delete in the Android app</h2>
+<p>In versions with this option, open <strong>Profile</strong> and choose <strong>Delete account</strong>. Tap <strong>Verify with Google</strong>, choose the same account and review what will be removed. Select <strong>Delete permanently</strong> to confirm. If this option is missing, use the website above.</p>
+<h2>What happens next</h2>
+<p>In app versions with Delete account, signing out asks Google to disconnect access. Deleting your account also requires disconnection. Revocation applies to all permissions and tokens you granted across every app and sign-in that shares the Google project used by Adlytics. You may need to sign in again on other devices. It does not remove your Google account or affect another user’s permissions.</p>
+<p>The service checks your identity, disconnects Adlytics access to Google and removes your Adlytics sign-in record from Firebase Authentication. This is automatic. A success message appears after the service has checked removal. If you see an unconfirmed result, retry the check. You may need to verify your identity again. A missing account or a sign-in error alone does not confirm deletion.</p>
+<p>The Android flow also stops scheduled report updates and alerts and clears the login, widget data, saved history, goals and temporary report copies linked to this account on this installation. The website cannot clear your devices. Older unassigned records, data on other devices and files you exported need separate removal.</p>
+<p>Your Google account, AdMob account, ad settings and original AdMob reports are unaffected. Deletion does not cancel or refund tips. This process does not remove purchase records, operational logs, diagnostics or correspondence that are not linked to your Adlytics login. Providers may keep records under their own policies, including for fraud prevention, security and accounting.</p>
+<h2>Disconnect Google and remove local copies</h2>
+<ol>
+<li>Export any reports you want to keep. In Adlytics, open Profile and tap Sign Out. This ends the local session. It does not delete the Firebase identity.</li>
+<li>Visit <a href="https://myaccount.google.com/connections">Google Account connections</a>, choose Adlytics and remove its access. You can do this even if the app is no longer installed.</li>
+<li>To erase the local archive, cached reports, goals, settings and credentials, open Android Settings, Apps, Adlytics, Storage and Clear storage. Android labels can vary. Clearing storage cannot be undone.</li>
+<li>Delete any exported files separately wherever you saved them.</li>
+</ol>
+<p><a href="index.html">Adlytics Privacy Policy</a></p>
+</main>
 </body>
 </html>

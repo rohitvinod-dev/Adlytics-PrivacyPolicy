@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Adlytics</title>
+    <title>Adlytics Privacy Policy | Adlytics</title>
     <style>
         * { box-sizing: border-box; }
         body {
@@ -34,88 +34,32 @@
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: January 11, 2026</p>
-        <p><span class="app-name">Adlytics</span> ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.</p>
-        <div class="highlight"><strong>Summary:</strong> Adlytics accesses your AdMob data in read-only mode and stores it locally on your device. We do not upload your analytics data to any external servers.</div>
-
-        <h2>Information We Collect</h2>
-        <h3>Google Account Information</h3>
-        <p>When you sign in with Google, we access:</p>
-        <ul>
-            <li>Your email address (for authentication)</li>
-            <li>Your name and profile picture (for display purposes)</li>
-        </ul>
-
-        <h3>AdMob Data</h3>
-        <p>With your authorization, we access your Google AdMob account data in <strong>read-only mode</strong>, including:</p>
-        <ul>
-            <li>Earnings and revenue data</li>
-            <li>Impressions, clicks, and performance metrics</li>
-            <li>App and ad unit information</li>
-            <li>Geographic performance data</li>
-        </ul>
-        <p>We do <strong>NOT</strong> modify any settings in your AdMob account.</p>
-
-        <h2>How We Use Your Information</h2>
-        <ul>
-            <li>Display your AdMob analytics within the app</li>
-            <li>Show earnings charts and performance metrics</li>
-            <li>Power home screen widgets with your data</li>
-            <li>Track your daily revenue goals (stored locally)</li>
-        </ul>
-
-        <h2>Data Storage</h2>
-        <p>Your AdMob data is:</p>
-        <ul>
-            <li><strong>Stored locally</strong> on your device only</li>
-            <li><strong>Never uploaded</strong> to external servers</li>
-            <li><strong>Cached temporarily</strong> for offline viewing and performance</li>
-        </ul>
-
-        <h2>Third-Party Services</h2>
-        <p>Our app uses the following third-party services that may collect information:</p>
-        <h3>Google AdMob (Advertising)</h3>
-        <p>We display ads to support the free version of the app. Google may collect device information for ad personalization. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></p>
-        <h3>Firebase Analytics</h3>
-        <p>We use Firebase Analytics to understand app usage patterns (crash reports, feature usage). This data is anonymous and aggregated. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></p>
-        <h3>RevenueCat</h3>
-        <p>We use RevenueCat to process optional donations and in-app purchases. <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a></p>
-
-        <h2>Data Sharing</h2>
-        <p>We do <strong>NOT</strong>:</p>
-        <ul>
-            <li>Sell your personal information</li>
-            <li>Share your AdMob data with third parties</li>
-            <li>Store your data on our servers</li>
-        </ul>
-
-        <h2>Data Security</h2>
-        <p>We protect your data through:</p>
-        <ul>
-            <li>Secure OAuth 2.0 authentication via Google</li>
-            <li>Local-only data storage on your device</li>
-            <li>No transmission of your analytics data to external servers</li>
-        </ul>
-
-        <h2>Your Rights</h2>
-        <p>You can:</p>
-        <ul>
-            <li><strong>Sign out</strong> at any time to revoke access</li>
-            <li><strong>Clear app data</strong> to delete all locally stored information</li>
-            <li><strong>Revoke permissions</strong> in your Google Account settings at <a href="https://myaccount.google.com/permissions" target="_blank">myaccount.google.com/permissions</a></li>
-        </ul>
-
-        <h2>Children's Privacy</h2>
-        <p>Adlytics is not intended for children under 13. We do not knowingly collect personal information from children under 13 years of age.</p>
-
-        <h2>Changes to This Policy</h2>
-        <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last updated" date at the top of this page.</p>
-
-        <h2>Contact Us</h2>
-        <p>If you have any questions about this Privacy Policy, please contact us at:</p>
-        <p>Email: <a href="mailto:rohitvinod.dev@gmail.com">rohitvinod.dev@gmail.com</a></p>
-    </div>
+<main class="container">
+<h1>Adlytics Privacy Policy</h1>
+<p>Adlytics: AdMob Analytics helps publishers understand their ad revenue. This policy explains how the Android app uses information when you sign in, view reports, use widgets or alerts, see ads or leave a tip.</p>
+<h2>Signing in and staying connected</h2>
+<p>Google handles your password. Adlytics uses Google Sign-In and Firebase Authentication to identify you by your Google profile and email address. Signing in can create a Firebase Authentication record for Adlytics. Google and Firebase process identifiers, including your email address and user ID, to manage this login.</p>
+<p>You give Adlytics read only access to your AdMob reports. It cannot change your ads or mediation settings. The app stores credentials on your device. It sends an authorization code to our Firebase Cloud Functions to obtain tokens from Google. To renew access, including for background reports, the app can send a refresh token through those functions. The functions return credentials to your device.</p>
+<h2>What we do with your reports</h2>
+<p>Adlytics requests estimated earnings, impressions, clicks, ad requests and breakdowns by date, app, ad unit, country and ad source directly from Google AdMob. It uses the results to display charts, calculate progress toward your goal, prepare reports, and update widgets and notifications. For a Google Play icon, Adlytics can send the app’s public package name to our Firebase function to look up the store listing. That response can be cached for seven days.</p>
+<p>In versions that show App Store icons, Adlytics can send the public App Store IDs of linked iOS apps and a storefront country code to Apple. The code comes from your device’s region setting or a default storefront. Adlytics matches results by store ID. These lookups do not include your AdMob reports, email address or Google credentials. Google and Apple can receive technical information such as your IP address when your device downloads icons. Tapping an App Store badge opens that app’s public listing.</p>
+<p>Widgets can refresh in the background about every 30 minutes. If you enable earnings alerts, Android can also request reports in the background for those alerts. Timing depends on your device and network. People who see your home or lock screen may see financial information. You can remove widgets and change notification settings in Profile or in Android.</p>
+<h2>Ads, measurement and reliability</h2>
+<p>Google Mobile Ads helps fund the app. Google’s advertising and consent services may process device and advertising identifiers, IP address, approximate location, interactions and diagnostic information for ad delivery, measurement and fraud prevention. Where required, Google offers privacy choices. In versions that support it, open Profile and select Ad privacy choices to revisit them.</p>
+<p>Firebase Analytics and Crashlytics can process app instance identifiers, app activity, device information, errors and crash diagnostics to measure use and investigate problems. Google and Firebase services also process technical information needed to operate and protect the service.</p>
+<h2>Optional tips</h2>
+<p>Google Play handles payment. RevenueCat processes purchase and transaction details and an app user identifier to confirm purchases. A tip does not unlock extra features. Adlytics does not receive your card number.</p>
+<h2>How long information stays</h2>
+<p>In app versions with Delete account, signing out asks Google to disconnect access. Deleting your account also requires disconnection. Revocation applies to all permissions and tokens you granted across every app and sign-in that shares the Google project used by Adlytics. You may need to sign in again on other devices. It does not remove your Google account or affect another user’s permissions.</p>
+<p>Your device can retain an earnings archive, goals, preferences and cached widget information between sessions. Signing out does not erase the archive. Clearing Android app storage removes the local app records. While you choose where to save a report, the app can keep a temporary copy in its private cache. It removes that copy when the export finishes or you cancel. Android may clear the cache. If the export is interrupted, a temporary copy may remain until the app or Android cleans up the cache. Files you export remain where you saved them until you remove them. Signing out or uninstalling does not delete a Firebase Authentication record.</p>
+<p>You can delete your Adlytics sign-in record and disconnect Google access using <a href="delete-data.html">account deletion</a>. The service checks your Google identity again and processes short-lived verification credentials to protect your account. It checks that the sign-in record was removed before confirming deletion. The Android flow also clears this account’s saved reports, goals, credentials and widget data from that installation and stops its scheduled report jobs. The website cannot erase data on your devices. Clear older unassigned records, other devices and exports separately.</p>
+<p>Payment providers and service providers may keep operational, diagnostic and transaction records under their own policies, including records required for accounting, fraud prevention or security. A support email is separate from your Adlytics login. If you contact us, we receive your email address and what you write. Email cannot authorize account deletion.</p>
+<p><a href="delete-data.html">Delete your Adlytics account and data</a> or <a href="https://myaccount.google.com/connections">manage Google account access</a>.</p>
+<h2>Children</h2>
+<p>Adlytics is a reporting tool for publishers. It is not intended for children under 13.</p>
+<h2>Service information and contact</h2>
+<p>Read the privacy information for <a href="https://policies.google.com/privacy">Google</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a> and <a href="https://www.revenuecat.com/privacy">RevenueCat</a>. For questions about this policy, email <a href="mailto:rohitvinod.dev@gmail.com">rohitvinod.dev@gmail.com</a>.</p>
+<p>Apple is a trademark of Apple Inc. App Store is a service mark of Apple Inc.</p>
+</main>
 </body>
 </html>
